@@ -1,0 +1,18 @@
+name: Practice demo feedback
+description: Report a problem with the sample workflow, not a real needle.
+body:
+  - type: markdown
+    attributes:
+      value: Do not include real needle locations, personal information or access keys. For a real discarded needle in a public space, don't touch it. Call Philadelphia 311.
+  - type: textarea
+    id: action
+    attributes:
+      label: What did you try?
+      description: Tell us which test location and app view you used, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Example iPhone Safari
